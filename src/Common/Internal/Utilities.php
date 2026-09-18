@@ -204,6 +204,8 @@ class Utilities
      */
     public static function startsWith($string, $prefix, $ignoreCase = false)
     {
+        $string = (string) $string;
+        $prefix = (string) $prefix;
         if ($ignoreCase) {
             $string = strtolower($string);
             $prefix = strtolower($prefix);
@@ -603,6 +605,8 @@ class Utilities
      */
     public static function endsWith($haystack, $needle, $ignoreCase = false)
     {
+        $haystack = (string) $haystack;
+        $needle   = (string) $needle;
         if ($ignoreCase) {
             $haystack = strtolower($haystack);
             $needle   = strtolower($needle);

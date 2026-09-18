@@ -60,9 +60,9 @@ class CommonRequestMiddleware extends MiddlewareBase
      * @param array       $headers              The headers to be added.
      */
     public function __construct(
-        IAuthScheme $authenticationScheme = null,
-        $storageAPIVersion,
-        $serviceSDKVersion,
+        ?IAuthScheme $authenticationScheme = null,
+        ?string $storageAPIVersion = null,
+        ?string $serviceSDKVersion = null,
         array $headers = array()
     ) {
         $this->authenticationScheme = $authenticationScheme;

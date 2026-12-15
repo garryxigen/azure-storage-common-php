@@ -322,7 +322,7 @@ class ServiceRestProxy extends RestProxy
         //add content-length to header
         $bodySize = $request->getBody()->getSize();
         if ($bodySize > 0) {
-            $request = $request->withHeader('content-length', $bodySize);
+            $request = $request->withHeader('content-length', (string) $bodySize);
         }
         return $request;
     }
